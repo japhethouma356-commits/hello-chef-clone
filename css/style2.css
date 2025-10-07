@@ -1,0 +1,375 @@
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.pg1 {
+  height: 80vh;
+  width: 100%;
+}
+
+.navbar {
+  height: 14%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar h1 {
+  margin-left: 50px;
+  color: red;
+}
+
+.tag {
+  height: 100%;
+  width: 20%;
+  display: flex;
+  align-items: start;
+}
+
+.list {
+  display: flex;
+  justify-content: space-evenly;
+  height: 80%;
+  width: 60%;
+  list-style: none;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.list li {
+  margin: 20px;
+}
+
+.list button {
+  height: 80%;
+  width: 10%;
+  border-radius: 50px;
+  background-color: #e42a12;
+  color: #fff;
+}
+
+.food {
+  height: 85%;
+  width: 100%;
+  background-color: #fef4ec;
+  display: flex;
+  background-image: url();
+}
+
+.pg2 {
+  height: 80vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -100px;
+}
+
+.chef {
+  height: 50%;
+  width: 30%;
+}
+
+.chef img {
+  height: 100%;
+  width: 100%;
+}
+
+.box {
+  height: 50%;
+  width: 30%;
+  margin-left: 50px;
+}
+
+.box p {
+  font-size: 20px;
+  color: #484848;
+}
+
+.box button {
+  height: 20%;
+  width: 40%;
+  border-radius: 30px;
+  color: white;
+  background-color: #e42a12;
+  font-size: 15px;
+  border: none;
+}
+
+.pg3 {
+  height: 60vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -100px;
+}
+
+.noodles {
+  height: 55%;
+  width: 30%;
+}
+
+.noodles img {
+  width: 100%;
+  height: 100%;
+}
+
+.recipe {
+  height: 55%;
+  width: 30%;
+  margin-left: 50px;
+}
+
+.recipe p {
+  font-size: 20px;
+  color: #484848;
+}
+
+.pg4 {
+  height: 50vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-evenly;
+}
+
+.step3 {
+  height: 70%;
+  width: 30%;
+  margin-left: 250px;
+}
+
+.step3 img {
+  height: 100%;
+  width: 100%;
+}
+
+.delivery {
+  height: 50%;
+  width: 50%;
+  margin-left: 50px;
+}
+
+.pg5 {
+  height: 80vh;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.side {
+  height: 70%;
+  width: 70%;
+  margin-left: 250px;
+}
+
+.side img {
+  height: 80%;
+  width: 100%;
+}
+
+.dice {
+  height: 50%;
+  width: 80%;
+  margin-left: 50px;
+}
+
+.dice p {
+  font-size: 20px;
+  color: #484848;
+}
+
+.dice button {
+  height: 20%;
+  width: 40%;
+  border-radius: 30px;
+  color: white;
+  background-color: #e42a12;
+  font-size: 15px;
+  border: none;
+}
+
+.pg6 {
+  height: 50vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: -60px;
+}
+
+.top {
+  height: 20%;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.bottom {
+  height: 80%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.first {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-right: -80px;
+}
+
+.first p {
+  font-size: 20px;
+  border: 2px solid grey;
+  padding: 10px;
+  height: 10%;
+  width: 60%;
+}
+
+.second {
+  height: 50%;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  display: flex;
+  margin-left: -80px;
+}
+
+.second p {
+  font-size: 20px;
+  border: 2px solid grey;
+  padding: 10px;
+  height: 10%;
+  width: 60%;
+
+}
+
+.pg6 button {
+  height: 10%;
+  width: 15%;
+  border-radius: 30px;
+  color: white;
+  background-color: #e42a12;
+  font-size: 15px;
+  border: none;
+  /* margin-top: -80px; */
+}
+
+.pg7{
+    height: 80%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hello{
+    height: 1%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+
+.four{
+   height: 40%;
+   width: 100%;
+   display: flex;
+    justify-content: center;
+    align-items: center; 
+    
+}
+
+.abt{
+  height: 20%;
+  width: 15%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.more{
+  height: 20%;
+  width: 15%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.work{
+  height: 20%;
+  width: 15%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact{
+  height: 20%;
+  width: 15%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.four ul{
+  color: #93969d;
+  font-size: 20px;
+  list-style: none;
+}
+
+.four h1{
+  font-size: 20px;
+  margin-left: 20px;
+}
+
+.good {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+.inp {
+  height: 20%;
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mini-inp{
+  height: 50%;
+  width: 100%;
+  display: flex;
+}
+
+.rewiew{
+  height: 20%;
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.re
